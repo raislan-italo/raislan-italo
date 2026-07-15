@@ -7,7 +7,6 @@
 
 <!-- Stats Animados -->
 <div>
-  <img src="https://komarev.com/ghpvc/?username=raislan-italo&label=👀%20Visitantes&color=667eea&style=for-the-badge" alt="Profile Views"/>
   <img src="https://img.shields.io/github/followers/raislan-italo?style=for-the-badge&logo=github&label=Followers&color=764ba2" alt="GitHub Followers"/>
   <img src="https://img.shields.io/github/stars/raislan-italo?style=for-the-badge&logo=github&label=Stars&color=00D9FF" alt="GitHub Stars"/>
 </div>
@@ -39,18 +38,18 @@
 <td>
 
 ```yaml
-👤 Nome:
+👤 Name:
   Raislan Ítalo
 
-🎓 Instituição de ensino:
-  Instituto Federal do Maranhão (IFMA)
+🎓 Educational Institution:
+  Federal Institute of Maranhão (IFMA)
 
-🏆 Competições de robótica:
-  🇧🇷 FIRA Nacional
-  🇰🇷 FIRA Mundial
+🏆 Robotics Competitions:
+  🇧🇷 FIRA Brazil
+  🇰🇷 FIRA World Cup
 
-🔬 Pesquisa:
-  • Inteligência Artificial
+🔬 Research:
+  • Artificial Intelligence
   • Computer Vision
   • Machine Learning
   • Computer Graphics
@@ -88,16 +87,14 @@ I am a developer passionate about the combination of **science**, **engineering*
 
 My goal is to develop technologies capable of solving real problems through the integration of:
 
-- 🤖 Inteligência Artificial
-- 👁️ Visão Computacional
-- 📱 Desenvolvimento Mobile
-- ⚙️ Sistemas Embarcados
-- 🎮 Computação Gráfica
-- 🚀 Robótica Competitiva
+- 🤖 Artificial Intelligence
+- 👁️ Computer Vision
+- 📱 Mobile Development
+- ⚙️ Embedded Systems
+- 🎮 Computer Graphics
+- 🚀 Competitive Robotics
 
-Atualmente participo da **Cyber-Squad IFMA**, onde desenvolvo projetos voltados para competições nacionais e internacionais de robótica.
-
-Também realizo pesquisas envolvendo **YOLO**, **OpenCV**, **Deep Learning** e **3D Gaussian Splatting**, buscando otimizar modelos para dispositivos móveis.
+Currently, I conduct research involving YOLO, OpenCV, Deep Learning, 3D Gaussian Splatting, and Robotics, focusing on optimizing models for mobile devices and developing intelligent robotic systems.
 
 <br>
 
@@ -109,9 +106,9 @@ Também realizo pesquisas envolvendo **YOLO**, **OpenCV**, **Deep Learning** e *
 
 </div>
 
-## 🎯 Expertise & Stack Tecnológico
+## 🎯 Expertise & Tech Stack
 
-### 💻 Linguagens de Programação
+### 💻 Programming Language
 
 <div align="center">
 
@@ -120,64 +117,46 @@ Também realizo pesquisas envolvendo **YOLO**, **OpenCV**, **Deep Learning** e *
 ![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white&labelColor=1a1a1a)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black&labelColor=1a1a1a)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white&labelColor=1a1a1a)
-![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white&labelColor=1a1a1a)
 ![Java](https://img.shields.io/badge/Java-007396?style=for-the-badge&logo=java&logoColor=white&labelColor=1a1a1a)
 ![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=white&labelColor=1a1a1a)
 
 </div>
 
-### 📱 Desenvolvimento Mobile
+### 📱 DataBase
 
 <div align="center">
 
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white&labelColor=1a1a1a)
-![Dart](https://img.shields.io/badge/Dart%20Framework-0175C2?style=for-the-badge&logo=dart&logoColor=white&labelColor=1a1a1a)
 ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black&labelColor=1a1a1a)
 ![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=for-the-badge&logo=supabase&logoColor=white&labelColor=1a1a1a)
-![Android](https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=black&labelColor=1a1a1a)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white&labelColor=1a1a1a)
 
 </div>
 
-### 🤖 Inteligência Artificial & Machine Learning
+### 🤖 Artificial Intelligence & Machine Learning
 
 <div align="center">
 
 ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white&labelColor=1a1a1a)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white&labelColor=1a1a1a)
 ![YOLO](https://img.shields.io/badge/YOLO-00D9FF?style=for-the-badge&logoColor=white&labelColor=1a1a1a)
 ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white&labelColor=1a1a1a)
-![ONNX](https://img.shields.io/badge/ONNX-005CED?style=for-the-badge&logoColor=white&labelColor=1a1a1a)
-![CUDA](https://img.shields.io/badge/CUDA%20GPU-76B900?style=for-the-badge&logo=nvidia&logoColor=white&labelColor=1a1a1a)
 ![Scikit-Learn](https://img.shields.io/badge/Scikit%20Learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white&labelColor=1a1a1a)
 
 </div>
 
-### 🔧 Backend & DevOps
+### 🔧 Backend
 
 <div align="center">
 
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white&labelColor=1a1a1a)
-![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white&labelColor=1a1a1a)
 ![Spring Boot](https://img.shields.io/badge/Spring%20Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white&labelColor=1a1a1a)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white&labelColor=1a1a1a)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white&labelColor=1a1a1a)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white&labelColor=1a1a1a)
-
-</div>
-
-### ☁️ Cloud & Infraestrutura
-
-<div align="center">
-
-![AWS](https://img.shields.io/badge/AWS-FF9900?style=for-the-badge&logo=amazonaws&logoColor=black&labelColor=1a1a1a)
-![Google Cloud](https://img.shields.io/badge/Google%20Cloud-4285F4?style=for-the-badge&logo=google-cloud&logoColor=white&labelColor=1a1a1a)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black&labelColor=1a1a1a)
 
 </div>
 
 ---
 
-## 🏆 Realizações & Conquistas
+## 🏆 Achievements & Accomplishments
 
 <div align="center">
 
@@ -190,142 +169,39 @@ Também realizo pesquisas envolvendo **YOLO**, **OpenCV**, **Deep Learning** e *
 
 ---
 
-## 📁 Projetos em Destaque
 
-### 🐐 **REBANHO VISION** - Sistema Inteligente de Detecção
-
-<div align="center">
-
-![Project Status](https://img.shields.io/badge/Status-🔥%20Active-00D9FF?style=for-the-badge)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![YOLO](https://img.shields.io/badge/YOLO%20v8-FF6F00?style=flat-square&logoColor=white)
-![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white)
-
-**Plataforma inteligente para detecção e contagem automática de cabras em tempo real**
-
-- ⚡ Acurácia > 95% em detecção
-- 🎥 Processamento em GPU (CUDA)
-- 📱 Deploy em Edge Devices
-- 🔍 Análise estatística em tempo real
-
-[🔗 Ver Projeto](https://github.com/raislan-italo) • [📊 Dataset](https://github.com/raislan-italo) • [📄 Paper](https://github.com/raislan-italo)
-
-</div>
-
----
-
-### 📱 **VIRTUS APP** - Aplicação Mobile Premium
+## 📊 GitHub Streak
 
 <div align="center">
-
-![Project Status](https://img.shields.io/badge/Status-✨%20Maintenance-667eea?style=for-the-badge)
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black)
-![Rating](https://img.shields.io/badge/Rating-⭐⭐⭐⭐⭐%204.8-00D9FF?style=flat-square)
-
-**App Flutter full-stack integrado com Firebase - Experiência impecável**
-
-- 🚀 1K+ usuários ativos
-- 💎 Arquitetura Clean + MVVM
-- ⚡ Performance otimizada
-- 🎨 UI/UX de primeira qualidade
-
-[🔗 Ver Projeto](https://github.com/raislan-italo) • [📲 Download](https://play.google.com/store) • [🎨 Figma](https://figma.com)
-
-</div>
-
----
-
-### 🤖 **CYBER-SQUAD ROBOTICS** - Projetos Competitivos
-
-<div align="center">
-
-![Project Status](https://img.shields.io/badge/Status-🏆%20Competing-764ba2?style=for-the-badge)
-![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![OpenCV](https://img.shields.io/badge/Vision-5C3EE8?style=flat-square&logo=opencv&logoColor=white)
-
-**Sistemas completos para competições nacionais e internacionais**
-
-- 🎯 Programação Embarcada
-- 📷 Visão Computacional avançada
-- ⚙️ Controle de Robôs autônomos
-- 🏆 Títulos em 5+ competições
-
-[🔗 Ver Repositório](https://github.com/raislan-italo) • [🎥 Demos](https://youtube.com) • [📚 Documentação](https://github.com/raislan-italo)
-
-</div>
-
----
-
-### 🔬 **3D GAUSSIAN SPLATTING** - Pesquisa Científica
-
-<div align="center">
-
-![Project Status](https://img.shields.io/badge/Status-📚%20Research-00D9FF?style=for-the-badge)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![CUDA](https://img.shields.io/badge/CUDA-76B900?style=flat-square&logo=nvidia&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
-
-**Otimização de renderização 3D para dispositivos móveis e AR**
-
-- 📉 Redução de memória: 60%
-- ⬆️ Aumento de FPS: 3x
-- 📱 Compatível com dispositivos móveis
-- 🎮 Aplicações em Realidade Aumentada
-
-[🔗 Ver Pesquisa](https://github.com/raislan-italo) • [📄 Paper](https://arxiv.org) • [💻 Code](https://github.com/raislan-italo)
-
-</div>
-
----
-
-## 📊 GitHub Analytics
-
-<div align="center">
-
-### 📈 Estatísticas
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=raislan-italo&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true&line_height=27&bg_color=0d1117&text_color=00D9FF&title_color=667eea)
-
-### 🏆 Linguagens Favoritas
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=raislan-italo&layout=compact&langs_count=10&theme=tokyonight&hide_border=true&bg_color=0d1117&text_color=00D9FF&title_color=667eea)
-
-### 🔥 GitHub Streak
 
 ![GitHub Streak](https://streak-stats.demolab.com?user=raislan-italo&theme=tokyonight&hide_border=true&background=0d1117&ring=667eea&fire=FF4500&currStreakNum=00D9FF&sideNums=00D9FF&sideLabels=667eea&dates=764ba2&stroke=667eea)
 
-### 🎖️ Trophies
-
-![Trophies](https://github-profile-trophy.vercel.app/?username=raislan-italo&theme=tokyonight&row=2&column=4&margin-w=15&margin-h=15&no-frame=true&background=0d1117&title_color=667eea&text_color=00D9FF&ring_color=764ba2)
-
 </div>
 
 ---
 
-## 🎓 Aprendizado Contínuo
+## 🎓 Continuous Learning
 
 <div align="center">
 
-| 🔬 Tópico | 📚 Foco | 🎯 Objetivo |
+| 🔬 Topic | 📚 Focus | 🎯 Goal |
 |-----------|--------|-----------|
-| **Advanced 3D Graphics** | Gaussian Splatting & NeRF | Otimização para mobile |
-| **Reinforcement Learning** | Multi-agent Systems | Controle autônomo de robôs |
-| **Large Language Models** | Fine-tuning & Prompt Eng. | Apps com IA conversacional |
-| **Real-time Graphics** | Vulkan & WebGPU | Performance extrema |
-| **Distributed Systems** | Kubernetes & Microservices | Escalabilidade massiva |
-| **Performance Optimization** | SIMD & Low-level Prog. | Máxima eficiência |
+| **Advanced 3D Graphics** | Gaussian Splatting & NeRF | Mobile optimization |
+| **Reinforcement Learning** | Multi-agent Systems | Autonomous robot control |
+| **Large Language Models** | Fine-tuning & Prompt Engineering | Conversational AI applications |
+| **Real-time Graphics** | Vulkan & WebGPU | Extreme performance |
+| **Distributed Systems** | Kubernetes & Microservices | Massive scalability |
+| **Performance Optimization** | SIMD & Low-level Programming | Maximum efficiency |
 
 </div>
 
 ---
 
-## 🤝 Vamos nos Conectar!
+## 🤝 Let's Connect!
 
 <div align="center">
 
-### 📲 Entre em Contato
+### 📲 Get in Touch
 
 ![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white&labelColor=1a1a1a)
 [![raislanitalo62@gmail.com](https://img.shields.io/badge/raislanitalo62%40gmail.com-667eea?style=flat-square&logoColor=white)](mailto:raislanitalo62@gmail.com)
@@ -336,23 +212,22 @@ Também realizo pesquisas envolvendo **YOLO**, **OpenCV**, **Deep Learning** e *
 ### 🌐 Social Media
 
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white&labelColor=1a1a1a)](https://github.com/raislan-italo)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=1a1a1a)](https://www.linkedin.com/in/raislan-italo)
-[![Twitter](https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white&labelColor=1a1a1a)](https://twitter.com/raislan_italo)
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white&labelColor=1a1a1a)](https://instagram.com/raislan.italo)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=1a1a1a)](https://www.linkedin.com/in/raislan-%C3%ADtalo-21768a269/)
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white&labelColor=1a1a1a)]((https://www.instagram.com/raislan_italo/))
 
 </div>
 
 ---
 
-## 💡 Citações Inspiradoras
+## 💡 Inspirational Quotes
 
 <div align="center">
 
-> **"O código é poesia que executa em uma máquina"** 🎭
+> **"Code is poetry that runs on a machine"** 🎭
 
-> **"Inovação é o encontro da curiosidade com a ação"** 🚀
+> **"Innovation is the meeting point between curiosity and action"** 🚀
 
-> **"A melhor forma de prever o futuro é criá-lo"** ⚡
+> **"The best way to predict the future is to create it"** ⚡
 
 </div>
 
@@ -363,15 +238,13 @@ Também realizo pesquisas envolvendo **YOLO**, **OpenCV**, **Deep Learning** e *
 <!-- Animated Footer -->
 ![](https://capsule-render.vercel.app/api?type=waving&color=gradient&height=150&section=footer&text=Happy%20Coding!%20💻&fontSize=40&fontColor=FFFFFF&animation=fadeIn&stroke=00D9FF&strokeWidth=2&bg=gradient&gradient=135,667eea,764ba2)
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=20&duration=4000&pause=1000&color=00D9FF&center=true&vCenter=true&width=600&lines=Thanks+for+visiting+my+profile!+👋;Feel+free+to+reach+out+%26+collaborate+🤝;Let's+build+something+amazing+together!+🚀" alt="Closing Message"/>
-
 </div>
 
 ---
 
 <div align="center">
 
-### 📍 Last Update: 2025
+### 📍 Last Update: 2026
 ### ✨ Made with 💜 & Caffeine ☕
 
 </div>
